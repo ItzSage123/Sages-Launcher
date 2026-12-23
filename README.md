@@ -2,16 +2,22 @@
 
 [**Download Scout Launcher for Windows x64**](https://github.com/ItzSage123/Sages-Launcher/releases/latest/download/SagesLauncher.exe)
 
-1. Save `SagesLauncher.exe` somewhere you can find it again and open it.
-2. Select **Install Game**. Leave the launcher open while it downloads and verifies the game.
-3. Select **Launch Game**. Use the same launcher each time you play.
+## Playing Alpha 6
 
-You can download the game without a GitHub account or an invitation. For Alpha 5, allow about 4 GB of free space on your Windows profile drive for downloading and installing the game. The launcher requires .NET Framework 4.8.
+1. Open `SagesLauncher.exe` and choose **Install Game** or **Update Game**. Allow about 4 GB of free space for the installation.
+2. Check that the installed game shows **0.1.0-alpha.6**. Select **Launch Game**.
+3. To play online, open **Server Browser → Continue with Discord**. Authorize the game in your browser, then return to the lobby list.
 
-## Updates and repairs
+You can install without a GitHub account. Online play uses Discord. You don’t need a developer invitation or Discord server membership. Everyone in a match must use the same game version.
 
-The launcher checks for updates when you open it. You can also select **Downloads → Check for updates**. Choose **Update Game** to install a new build or **Update & restart** for a launcher update.
+## If you already have a launcher
 
-If your download stops, try again to reuse the parts that finished. Use **Downloads → Verify & repair** to check an installed game.
+| What you see | What to do |
+| --- | --- |
+| Scout Launcher 1.2.0 | Choose **Downloads → Update & restart**, then **Update Game**. |
+| **Install alpha** or **Update / repair** | Download the EXE above once. Open it to use your existing managed installation. |
+| A message mentioning a Sages-Dev invitation | Close the game and update to Alpha 6. Launch from Scout Launcher instead of an old game shortcut. |
 
-This is an unofficial fan project.
+The launcher checks for updates each time you open it. Use **Downloads → Check for updates** to refresh manually. If your download stops, try again to reuse verified parts. **Verify & repair** checks an installed game.
+
+This unofficial fan project requires Windows x64 and .NET Framework 4.8.
